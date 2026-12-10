@@ -1,0 +1,31 @@
+{
+  "name": "range-rent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 hook that rents a tick range to one address exclusively, so nobody else can add just-in-time liquidity there while the lease runs. The rent, paid in the pool's currency1, is donated to its liquidity providers. Unaudited.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/range-rent.git"
+  },
+  "homepage": "https://range-rent.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-v4-hooks",
+    "uniswap-hooks",
+    "hooks",
+    "amm",
+    "solidity",
+    "defi",
+    "liquidity",
+    "jit-liquidity",
+    "mev",
+    "foundry"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
